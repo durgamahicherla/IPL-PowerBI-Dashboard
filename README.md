@@ -19,7 +19,8 @@ This project analyzes IPL cricket data using Power BI to uncover insights about 
 
 ## 📸 Dashboard Preview
 
-(Add your screenshot here)
+![Dashboard]![IPL  Dashboard](https://github.com/user-attachments/assets/eb7053ce-f2fb-47d4-82f6-2af13c524491)
+
 
 ## 🚀 How to Use
 
