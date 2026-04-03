@@ -29,4 +29,4 @@ This project analyzes IPL cricket data using Power BI to uncover insights about 
 
 ## 📌 Author
 
-Your Name
+Durga Mahicherla
